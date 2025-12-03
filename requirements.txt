@@ -1,0 +1,5 @@
+pymupdf
+nltk
+transformers
+torch
+accelerate
