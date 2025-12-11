@@ -1,4 +1,4 @@
-# Nexus PDF Tool 🚀
+# Nexus PDF Tool
 
 Ferramenta CLI em Python para análise, extração de imagens e resumo de PDFs usando Inteligência Artificial local.
 
